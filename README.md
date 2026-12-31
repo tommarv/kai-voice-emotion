@@ -1,6 +1,6 @@
-<p align="center"><a href="https://tommarv.github.io/kai-voice-emotion/"><img src="img/uvod.svg" width="100%" alt="Tento hlas nie je človek. KAI Voice Emotion 1.0.0. Špirála je odtlačok skutočnej vety, ktorú povedal model."></a></p>
+<p align="center"><a href="https://hlas.marv.sk/"><img src="img/uvod.svg" width="100%" alt="Tento hlas nie je človek. KAI Voice Emotion 1.0.0. Špirála je odtlačok skutočnej vety, ktorú povedal model."></a></p>
 
-<h3 align="center"><a href="https://tommarv.github.io/kai-voice-emotion/">▶ Klikni do odtlačku a vypočuj si ho</a></h3>
+<h3 align="center"><a href="https://hlas.marv.sk/">▶ Klikni do odtlačku a vypočuj si ho</a></h3>
 
 <p align="center">Slovenský hlas od nuly: vlastný kód, vlastné váhy, jeden MacBook a šestnásť hodín.<br><i>A Slovak text-to-speech voice built from scratch on one laptop.</i></p>
 
@@ -25,7 +25,7 @@ Dnes hovorí normálne. Celý príbeh má 33 sekúnd a rozpráva ho **sám model
 - **Namiešať si hlas** z tónu a dychu
 - **Pustiť štyri verzie** tej istej vety po sebe
 
-Všetko je na [jednej stránke](https://tommarv.github.io/kai-voice-emotion/), nič sa neinštaluje.
+Všetko je na [jednej stránke](https://hlas.marv.sk/), nič sa neinštaluje.
 
 <br clear="all">
 
