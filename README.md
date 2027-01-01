@@ -1,4 +1,4 @@
-<p align="center"><a href="https://hlas.marv.sk/"><img src="img/uvod.svg" width="100%" alt="Tento hlas nie je človek. KAI Voice Emotion 1.0.0. Špirála je odtlačok skutočnej vety, ktorú povedal model."></a></p>
+<p align="center"><a href="https://hlas.marv.sk/"><img src="img/uvod.svg" width="100%" alt="Tento hlas nie je človek. KAI Voice Emotion 1.1.0. Špirála je odtlačok skutočnej vety, ktorú povedal model."></a></p>
 
 <h3 align="center"><a href="https://hlas.marv.sk/">▶ Klikni do odtlačku a vypočuj si ho</a></h3>
 
@@ -14,7 +14,7 @@ Potreboval som nahovoriť komerčné videá. Dabovať to sám je zdĺhavé a pra
 
 Tak vznikol vlastný hlas. Najprv v ňom bolo bručanie, potom šum. Preskakoval z tónu na tón a nakoniec znel ako iskry pri zváraní.
 
-Dnes hovorí normálne. Celý príbeh má 33 sekúnd a rozpráva ho **sám model**.
+Dnes hovorí normálne, a od verzie **1.1.0** aj zrozumiteľnejšie. Celý príbeh má 33 sekúnd a rozpráva ho **sám model**, ešte vo verzii 1.0.0.
 
 **[Pozrieť film na YouTube](https://youtube.com/shorts/nbOGpn3OtKk)**
 
@@ -37,7 +37,7 @@ Oranžové hlásky majú tón hlasiviek, modré sú čistý dych. Model určí, 
 
 ## Rovnaká veta, štyri pokusy
 
-<img src="img/vyvoj.svg" width="100%" alt="Odtlačky rovnakej vety vo verziách V4, V5, V7 a 1.0.0.">
+<img src="img/vyvoj.svg" width="100%" alt="Odtlačky rovnakej vety vo verziách V4, V7, 1.0.0 a 1.1.0.">
 
 Každá špirála je skutočný zvuk danej verzie. Čím dlhšia čiarka, tým silnejší hlas v tej chvíli.
 
@@ -45,11 +45,12 @@ Každá špirála je skutočný zvuk danej verzie. Čím dlhšia čiarka, tým s
 
 | | |
 |---|---|
+| **Verzia** | 1.1.0, naučená z vyčistených nahrávok |
 | **Jazyk a hlas** | slovenčina, jeden mužský hlas |
 | **Zvuk** | 24 kHz |
 | **Veľkosť** | asi 13 miliónov parametrov |
-| **Vie** | bežné vety, otázky, tempo a melódiu |
-| **Ešte nevie** | emócie, číslice, cudzie slová |
+| **Vie** | bežné vety, otázky, tempo, melódiu a bežné cudzie slová (notebook, video, YouTube) |
+| **Ešte nevie** | emócie, číslice |
 
 **Emócie pripravujeme.** Najprv sa musel naučiť hovoriť normálne, a to dá zabrať aj ľuďom.
 
