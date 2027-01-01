@@ -1,3 +1,5 @@
+<p align="right"><a href="README.en.md">English</a></p>
+
 <p align="center"><a href="https://hlas.marv.sk/"><img src="img/uvod.svg" width="100%" alt="Tento hlas nie je človek. KAI Voice Emotion 1.1.0. Špirála je odtlačok skutočnej vety, ktorú povedal model."></a></p>
 
 <h3 align="center"><a href="https://hlas.marv.sk/">▶ Klikni do odtlačku a vypočuj si ho</a></h3>
