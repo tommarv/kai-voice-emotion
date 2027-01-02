@@ -53,7 +53,7 @@ Diera, písmená, OpenAI. Vo vetách, z ktorých sa učil, väčšina takých sl
 | | |
 |---|---|
 | **Slovenčina** | verzia 1.2.0, naučená z vyčistených nahrávok |
-| **Angličtina** | verzia 0.2, samostatný model, naučený z 89 viet, [vypočuť](https://hlas.marv.sk/en/) |
+| **Angličtina** | verzia 0.3, samostatný model, naučený zo 101 viet, [vypočuť](https://hlas.marv.sk/en/) |
 | **Hlas** | jeden mužský hlas |
 | **Zvuk** | 24 kHz |
 | **Veľkosť** | asi 13 miliónov parametrov |

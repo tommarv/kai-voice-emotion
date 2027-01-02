@@ -29,7 +29,7 @@ It is all on [one page](https://hlas.marv.sk/en/), nothing to install.
 | | |
 |---|---|
 | **Slovak** | version 1.2.0, trained on cleaned recordings |
-| **English** | version 0.2, a separate model, learned from 89 recorded sentences |
+| **English** | version 0.3, a separate model, learned from 101 recorded sentences |
 | **Voice** | one male voice |
 | **Sound** | 24 kHz |
 | **Size** | about 13 million parameters |
@@ -45,7 +45,10 @@ It got 120 sentences it had never seen, one try each, and a speech recogniser wr
 | Slovak voice, no English lessons | 30 of 120 |
 | After 28 recorded sentences | 68 of 120 |
 | After 44, English 0.1 | 85 of 120 |
-| **After 89, English 0.2** | **90 of 120** |
+| After 89, English 0.2 | 90 of 120 |
+| **After 101, English 0.3, speaking 15 % slower** | **101 of 120** |
+
+The last step up comes from slowing down: at the same slower pace English 0.2 got 102. Version 0.3 says “the” and “without” better, and that was judged by ear.
 
 It has an accent and still trips over some words. The Slovak voice is a separate model and did not change.
 
