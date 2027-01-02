@@ -16,7 +16,8 @@ Today it talks normally, and since version **1.1.0** more clearly too. [The whol
 
 ### What you can try
 
-- **Guess five English sentences**, spoken by a voice nobody taught English
+- **Guess five English sentences** the voice never saw while learning
+- **Hear the same sentence before and after** its English lessons
 - **Click a word** and the voice starts there
 - **Mix a voice** out of tone and breath
 - **Play four versions** of the same sentence one after another
@@ -27,16 +28,29 @@ It is all on [one page](https://hlas.marv.sk/en/), nothing to install.
 
 | | |
 |---|---|
-| **Version** | 1.1.0, trained on cleaned recordings |
-| **Language and voice** | Slovak, one male voice |
+| **Slovak** | version 1.1.0, trained on cleaned recordings |
+| **English** | version 0.1, a separate model, learned from 44 recorded sentences |
+| **Voice** | one male voice |
 | **Sound** | 24 kHz |
 | **Size** | about 13 million parameters |
 | **It can** | everyday sentences, questions, pace, melody and common foreign words |
 | **It cannot yet** | emotions, digits |
 
+## How good is the English?
+
+It got 120 sentences it had never seen, one try each, and a speech recogniser wrote down what it heard.
+
+| | Written down exactly |
+|---|---|
+| Slovak voice, no English lessons | 30 of 120 |
+| After the first lesson | 68 of 120 |
+| **After the second, English 0.1** | **85 of 120** |
+
+It has an accent and still trips over some words. The Slovak voice is a separate model and did not change.
+
 ## Would you like this voice?
 
-The model and the training code are not here, this is a showcase. If you need a Slovak voice for a video or a product, get in touch through **[marv.sk](https://marv.sk/en/#napiste)**.
+The model and the training code are not here, this is a showcase. If you need a voice for a video or a product, get in touch through **[marv.sk](https://marv.sk/en/#napiste)**.
 
 ---
 

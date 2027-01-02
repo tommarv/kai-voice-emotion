@@ -47,8 +47,9 @@ Každá špirála je skutočný zvuk danej verzie. Čím dlhšia čiarka, tým s
 
 | | |
 |---|---|
-| **Verzia** | 1.1.0, naučená z vyčistených nahrávok |
-| **Jazyk a hlas** | slovenčina, jeden mužský hlas |
+| **Slovenčina** | verzia 1.1.0, naučená z vyčistených nahrávok |
+| **Angličtina** | verzia 0.1, samostatný model, naučený zo 44 viet, [vypočuť](https://hlas.marv.sk/en/) |
+| **Hlas** | jeden mužský hlas |
 | **Zvuk** | 24 kHz |
 | **Veľkosť** | asi 13 miliónov parametrov |
 | **Vie** | bežné vety, otázky, tempo, melódiu a bežné cudzie slová (notebook, video, YouTube) |
