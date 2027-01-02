@@ -16,8 +16,8 @@ Today it talks normally, and since version **1.1.0** more clearly too. [The whol
 
 ### What you can try
 
-- **Type a sentence**, even in English, and see how a Slovak would read it
-- **Click a sound** and hear it in a real Slovak word
+- **Guess five English sentences**, spoken by a voice nobody taught English
+- **Click a word** and the voice starts there
 - **Mix a voice** out of tone and breath
 - **Play four versions** of the same sentence one after another
 
