@@ -77,7 +77,7 @@ function kresliEn(){const v=K.hadaj[ei],t=cas("en");odt($("c5"),v.o,t<0?-1:t/v.s
 let vi=0,nas=[1,1];const gt={},V=()=>K.vety[vi],TP=["slow","normal","fast"],VY=["none","natural","strong"],kluc=()=>""+nas[0]+nas[1];
 function slova(){const v=V();$("hl").replaceChildren(...v.w.map(([w,z])=>{const b=document.createElement("button");b.textContent=w;b.setAttribute("aria-label","Play from the word "+w);b.onclick=()=>hraj("veta",[v],{od:Math.max(0,z-.02)});return b}));document.querySelectorAll("#vety button").forEach((b,i)=>b.setAttribute("aria-pressed",i===vi))}
 K.vety.forEach((v,i)=>{const b=document.createElement("button");b.textContent=v.t;b.onclick=()=>{poradie++;stop();vi=i;slova();kresli()};$("vety").append(b)});
-const POP={"V4":"The first you could understand","1.0.0":"The first voice allowed out","1.1.0":"Clearer, today’s Slovak voice","English 0.1":"The first one with English lessons"};
+const POP={"V4":"The first you could understand","1.0.0":"The first voice allowed out","1.1.0":"Clearer, still only Slovak","English 0.1":"The first one with English lessons"};
 const POCUL=["Good to listen.","When we start finding out.","Which is a 2-2."];
 function karty(kam,L,pre,nad,pod){L.forEach((v,i)=>{const b=document.createElement("button"),c=document.createElement("canvas"),s=document.createElement("span"),n=nad(v);b.setAttribute("aria-label","Play: "+(n||"")+" "+pod(v));b.append(c);if(n){const q=document.createElement("b");q.textContent=n;b.append(q)}s.textContent=pod(v);b.append(s);b.onclick=()=>hraje&&hraje.id===pre+i?(poradie++,stop(),kresli()):hraj(pre+i,[v]);$(kam).append(b)})}
 karty("odt",K.vety,"o",()=>"",v=>v.t);karty("vyv",K.vyvoj,"v",v=>v.v,v=>POP[v.v]);

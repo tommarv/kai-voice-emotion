@@ -1,6 +1,6 @@
 <p align="right"><a href="README.en.md">English</a></p>
 
-<p align="center"><a href="https://hlas.marv.sk/"><img src="img/uvod.svg" width="100%" alt="Tento hlas nie je človek. KAI Voice Emotion 1.1.0. Špirála je odtlačok skutočnej vety, ktorú povedal model."></a></p>
+<p align="center"><a href="https://hlas.marv.sk/"><img src="img/uvod.svg" width="100%" alt="Tento hlas nie je človek. KAI Voice Emotion 1.2.0. Špirála je odtlačok skutočnej vety, ktorú povedal model."></a></p>
 
 <h3 align="center"><a href="https://hlas.marv.sk/">▶ Klikni do odtlačku a vypočuj si ho</a></h3>
 
@@ -16,7 +16,7 @@ Potreboval som nahovoriť komerčné videá. Dabovať to sám je zdĺhavé a pra
 
 Tak vznikol vlastný hlas. Najprv v ňom bolo bručanie, potom šum. Preskakoval z tónu na tón a nakoniec znel ako iskry pri zváraní.
 
-Dnes hovorí normálne, a od verzie **1.1.0** aj zrozumiteľnejšie. Celý príbeh má 33 sekúnd a rozpráva ho **sám model**, ešte vo verzii 1.0.0.
+Dnes hovorí normálne, od verzie **1.1.0** aj zrozumiteľnejšie a od **1.2.0** zvláda aj väčšinu slov, na ktorých sa vo filmoch potkýnal. Celý príbeh má 33 sekúnd a rozpráva ho **sám model**, ešte vo verzii 1.0.0.
 
 **[Pozrieť film na YouTube](https://youtube.com/shorts/nbOGpn3OtKk)**
 
@@ -25,7 +25,8 @@ Dnes hovorí normálne, a od verzie **1.1.0** aj zrozumiteľnejšie. Celý príb
 - **Napísať vlastnú vetu** a vidieť, ako ju model číta
 - **Kliknúť na hlásku** a počúvať od nej
 - **Namiešať si hlas** z tónu a dychu
-- **Pustiť štyri verzie** tej istej vety po sebe
+- **Pustiť päť verzií** tej istej vety po sebe
+- **Hádať so strojom**, čo hlas hovoril predtým a čo hovorí teraz
 
 Všetko je na [jednej stránke](https://hlas.marv.sk/), nič sa neinštaluje.
 
@@ -37,17 +38,21 @@ Všetko je na [jednej stránke](https://hlas.marv.sk/), nič sa neinštaluje.
 
 Oranžové hlásky majú tón hlasiviek, modré sú čistý dych. Model určí, ako dlho a ako vysoko má každá znieť, a až potom z nich vyrobí zvuk.
 
-## Rovnaká veta, štyri pokusy
+## Rovnaká veta, päť pokusov
 
-<img src="img/vyvoj.svg" width="100%" alt="Odtlačky rovnakej vety vo verziách V4, V7, 1.0.0 a 1.1.0.">
+<img src="img/vyvoj.svg" width="100%" alt="Odtlačky rovnakej vety vo verziách V4, V7, 1.0.0, 1.1.0 a 1.2.0.">
 
 Každá špirála je skutočný zvuk danej verzie. Čím dlhšia čiarka, tým silnejší hlas v tej chvíli.
+
+## Slová, ktoré mu nešli
+
+Diera, písmená, OpenAI. Vo vetách, z ktorých sa učil, väčšina takých slov nebola ani raz, a vo filmoch to bolo počuť. Pre verziu 1.2.0 preto pribudlo 30 krátkych viet: z dvadsiatich sa učil, na desiatich sa skúšal. Prepisovač reči v nich spoznal dôležité slovo **8-krát z 10**, predtým 3-krát. „Uplietol“ stále nevie.
 
 ## Kde je teraz
 
 | | |
 |---|---|
-| **Slovenčina** | verzia 1.1.0, naučená z vyčistených nahrávok |
+| **Slovenčina** | verzia 1.2.0, naučená z vyčistených nahrávok |
 | **Angličtina** | verzia 0.1, samostatný model, naučený zo 44 viet, [vypočuť](https://hlas.marv.sk/en/) |
 | **Hlas** | jeden mužský hlas |
 | **Zvuk** | 24 kHz |

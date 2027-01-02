@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">Slovensky</a></p>
 
-<p align="center"><a href="https://hlas.marv.sk/en/"><img src="img/uvod_en.svg" width="100%" alt="This voice is not human. KAI Voice Emotion 1.1.0. The spiral is the imprint of a real sentence spoken by the model."></a></p>
+<p align="center"><a href="https://hlas.marv.sk/en/"><img src="img/uvod_en.svg" width="100%" alt="This voice is not human. KAI Voice Emotion 1.2.0. The spiral is the imprint of a real sentence spoken by the model."></a></p>
 
 <h3 align="center"><a href="https://hlas.marv.sk/en/">▶ Click the imprint and listen</a></h3>
 
@@ -12,7 +12,7 @@ I needed a voice for commercial videos. Recording everything myself is slow, and
 
 So I made one. First it growled, then it hissed. It jumped from note to note and finally sounded like sparks from a welding torch.
 
-Today it talks normally, and since version **1.1.0** more clearly too. [The whole story takes 33 seconds](https://youtube.com/shorts/nbOGpn3OtKk) and **the model narrates it itself**, in Slovak, still as version 1.0.0.
+Today it talks normally, and since version **1.1.0** more clearly too. Version **1.2.0** took extra lessons in the Slovak words it used to trip over. [The whole story takes 33 seconds](https://youtube.com/shorts/nbOGpn3OtKk) and **the model narrates it itself**, in Slovak, still as version 1.0.0.
 
 ### What you can try
 
@@ -28,7 +28,7 @@ It is all on [one page](https://hlas.marv.sk/en/), nothing to install.
 
 | | |
 |---|---|
-| **Slovak** | version 1.1.0, trained on cleaned recordings |
+| **Slovak** | version 1.2.0, trained on cleaned recordings |
 | **English** | version 0.1, a separate model, learned from 44 recorded sentences |
 | **Voice** | one male voice |
 | **Sound** | 24 kHz |
